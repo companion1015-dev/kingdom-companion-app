@@ -40,7 +40,7 @@ export default function PrayerLivePage() {
           <h1 className="font-display text-3xl font-light text-navy dark:text-cream">Live Prayer</h1>
         </div>
         <p className="text-navy/75 dark:text-cream/70 font-body font-medium text-sm mb-8">
-          Join a live, video-based corporate prayer session — watch freely without an account, or sign in to join the conversation.
+          Watch live Christian prayer broadcasts on Kingdom Companion. Find spiritual encouragement and join believers in prayer through live streams. You can watch without creating an account.
         </p>
 
         {isHost && <NewRoomForm onCreated={refresh} />}
