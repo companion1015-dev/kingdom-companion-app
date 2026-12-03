@@ -7,7 +7,7 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: '*',
       allow: '/',
     },
-    sitemap: 'https://kingdomcomp.com/sitemap.xml',
+    sitemap: 'https://www.kingdomcomp.com/sitemap.xml',
   }
 }
 
