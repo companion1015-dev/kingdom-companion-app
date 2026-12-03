@@ -7,6 +7,7 @@ const PWAProvider = dynamic(() => import('@/modules/pwa/components/PWAProvider')
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_APP_URL ?? 'https://kingdom-companion.vercel.app'),
+  verification: { google: 'vUtNVzYXJI3wbAPs3RIgphIW6OPl9IaUK7S6-S6r1eA' },
   title: {
     default: 'Kingdom Companion — Scripture. Encouragement. Peace. Purpose.',
     template: '%s | Kingdom Companion',
