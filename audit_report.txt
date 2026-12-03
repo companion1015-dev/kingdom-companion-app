@@ -1,0 +1,136 @@
+
+==================== 1. PROJECT STRUCTURE & SUPABASE CONFIG ====================
+total 740
+drwxrwxrwx+  11 codespace root        4096 Nov 24 13:33 .
+drwxr-xrwx+   5 codespace root        4096 Oct 18 12:02 ..
+-rw-rw-rw-    1 codespace codespace   5499 Oct 18 12:13 .env
+-rw-rw-rw-    1 codespace codespace   5499 Oct 18 13:15 .env.example
+drwxrwxrwx+   8 codespace root        4096 Nov 24 12:13 .git
+-rw-rw-rw-    1 codespace codespace     53 Oct 18 13:15 .gitignore
+drwxrwxrwx+   6 codespace codespace   4096 Nov 24 12:11 .next
+-rw-rw-rw-    1 codespace codespace   3669 Oct 18 13:15 README.md
+-rw-rw-rw-    1 codespace codespace     82 Nov 24 13:35 audit_report.txt
+drwxrwxrwx+   2 codespace codespace   4096 Oct 29 10:26 docs
+-rw-rw-rw-    1 codespace root           0 Oct 18 12:02 full_365_day_plan.json
+-rw-rw-rw-    1 codespace root         201 Oct 18 12:02 next-env.d.ts
+-rw-rw-rw-    1 codespace root        4578 Oct 18 12:02 next.config.js
+drwxrwxrwx+ 453 codespace codespace  20480 Oct 30 19:09 node_modules
+-rw-rw-rw-    1 codespace codespace 322070 Oct 30 20:38 package-lock.json
+-rw-rw-rw-    1 codespace codespace   1445 Oct 30 20:38 package.json
+-rw-rw-rw-    1 codespace root          68 Oct 18 12:02 postcss.config.js
+drwxrwxrwx+   3 codespace root        4096 Oct 18 12:02 prisma
+-rw-rw-rw-    1 codespace root         189 Oct 18 12:02 prisma.config.ts
+-rw-rw-rw-    1 codespace root         300 Oct 18 12:02 promote-admin.mjs
+drwxrwxrwx+   4 codespace root        4096 Nov 24 12:11 public
+drwxrwxrwx+   2 codespace codespace   4096 Oct 29 10:26 scripts
+drwxrwxrwx+   8 codespace root        4096 Oct 18 12:02 src
+-rw-rw-rw-    1 codespace codespace   4938 Nov 24 13:30 supabase_readonly_audit.sh
+-rw-rw-rw-    1 codespace root        2283 Oct 18 12:02 tailwind.config.ts
+-rw-rw-rw-    1 codespace codespace    585 Oct 18 13:15 tsconfig.json
+-rw-rw-rw-    1 codespace codespace 293681 Nov 24 12:10 tsconfig.tsbuildinfo
+-rw-rw-rw-    1 codespace root         105 Oct 18 12:02 vercel.json
+drwxrwxrwx+   2 codespace root        4096 Oct 18 12:02 worker
+--- supabase/ directory ---
+NO supabase/ directory
+config.toml: no
+--- package.json supabase deps/scripts ---
+20:    "@supabase/ssr": "^0.12.0",
+21:    "@supabase/supabase-js": "^2.110.0",
+--- client usage (files only) ---
+./README.md
+./package-lock.json
+./src/app/prayer/page.tsx
+./src/lib/storage/attachments.ts
+./tsconfig.tsbuildinfo
+./audit_report.txt
+./package.json
+./supabase_readonly_audit.sh
+--- service_role usage (files only) ---
+./src/app/api/v1/admin/content/storage-diag/route.ts
+./src/lib/storage/attachments.ts
+--- direct Postgres usage (files only) ---
+./README.md
+./package-lock.json
+./.env
+./src/app/(app)/reading-plans/[id]/page.tsx
+./src/app/api/v1/topics/route.ts
+./src/app/api/v1/topics/[slug]/route.ts
+./src/app/api/v1/devotionals/series/[slug]/route.ts
+./src/app/api/v1/devotionals/route.ts
+./src/app/api/v1/admin/content/topics/route.ts
+./src/app/api/v1/admin/content/topics/[id]/route.ts
+./src/app/api/v1/admin/content/devotionals/route.ts
+./src/app/api/v1/admin/content/devotionals/[id]/entries/route.ts
+./src/app/api/v1/admin/content/devotionals/[id]/entries/[entryId]/route.ts
+./src/app/api/v1/admin/content/devotionals/[id]/route.ts
+./src/app/api/v1/admin/content/storage-diag/route.ts
+./src/app/api/v1/admin/content/books/route.ts
+./src/app/api/v1/admin/content/books/[id]/route.ts
+./src/app/api/v1/admin/content/daily/[date]/route.ts
+./src/app/api/v1/admin/content/daily/route.ts
+./src/app/api/v1/admin/content/reading-plans/route.ts
+
+==================== 2. MIGRATION WORKFLOW ====================
+./prisma
+count: 0
+--- loose .sql files outside migrations ---
+--- CI workflows touching supabase ---
+
+==================== 3. TABLES CREATED (file:line) ====================
+
+==================== 4. GRANT / REVOKE / DEFAULT PRIVILEGES ====================
+NONE FOUND
+
+==================== 5. RLS ====================
+--- ENABLE RLS ---
+NONE FOUND
+--- CREATE POLICY ---
+NONE FOUND
+--- RISKY: using (true) / with check (true) ---
+none
+--- policies for anon/public ---
+none
+--- SECURITY DEFINER ---
+none
+--- views ---
+none
+--- user_metadata in SQL ---
+none
+
+==================== 6. PRIVATE DATA INDICATORS ====================
+
+==================== 7. SECRETS SCAN (locations only, values never printed) ====================
+--- env files tracked by git ---
+none tracked
+3:.env.local
+4:.env
+--- JWT-like strings (file:line only) ---
+--- secret-like patterns (file:line only) ---
+.env.example:9  [value hidden]
+.env.example:10  [value hidden]
+--- public-prefixed vars that look like secrets (names only) ---
+none
+--- env files ever committed (commit id + path) ---
+dc8b645
+.env.example
+
+115c93d
+.env.example
+
+b736e9d
+.env.example
+
+c78fe61
+.env.example
+
+7885d79
+.env.example
+
+7e10b74
+.env.example
+
+==================== 8. TABLES THE APP CALLS ====================
+      2 prayer_rooms
+--- rpc calls ---
+
+==================== DONE (read-only) ====================
