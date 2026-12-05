@@ -119,8 +119,9 @@ export const navMenu: NavEntry[] = [
     label: 'Community',
     items: [
       { label: 'Prayer Wall', href: '/prayer-wall', description: 'Share and pray for requests' },
-      { label: 'Live Prayer', href: '/prayer-live', description: 'Join a live prayer room' },
-      { label: 'Blog',        href: '/blog',         description: 'Articles and resources' },
+      { label: 'Conferencing', href: '/prayer-room', description: 'Start or join a live video prayer room' },
+      { label: 'Live Prayer', href: '/prayer-live', description: 'Watch live prayer broadcasts and recordings' },
+      { label: 'Blog', href: '/blog', description: 'Articles and resources' },
     ],
   },
   { label: 'Give',  href: '/support' },
