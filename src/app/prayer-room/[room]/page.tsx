@@ -82,8 +82,8 @@ export default function PrayerRoom() {
       serverUrl={process.env.NEXT_PUBLIC_LIVEKIT_URL}
       token={token}
       connect
-      video={!listen}
-      audio={!listen}
+      video={false}
+      audio={false}
       data-lk-theme="default"
       style={{ height: "100dvh" }}
       onDisconnected={() => router.push("/prayer-room")}
