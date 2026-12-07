@@ -112,6 +112,9 @@ export default function PrayerRoom() {
         <button onClick={copy} style={chip}>
           {copied ? "Link copied" : "Copy invite link"}
         </button>
+        <span style={{ ...chip, cursor: "default" }}>
+          API role: {role || "loading"}
+        </span>
         {role === "host" && <HostPanel room={room} />}
       </div>
     </LiveKitRoom>
