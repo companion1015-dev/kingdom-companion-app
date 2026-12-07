@@ -23,5 +23,9 @@ export async function POST(req: Request) {
     canPublishData: true, // chat + prayer requests
     roomAdmin: isHost,
   });
-  return NextResponse.json({ token: await at.toJwt(), role: isHost ? "host" : "participant" });
+  return NextResponse.json({
+    token: await at.toJwt(),
+    role: isHost ? "host" : "participant",
+    authenticatedAs: user.name,
+  });
 }

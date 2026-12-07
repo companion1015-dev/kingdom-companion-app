@@ -16,6 +16,7 @@ export default function PrayerRoom() {
   const router = useRouter();
   const [token, setToken] = useState("");
   const [role, setRole] = useState("");
+  const [authenticatedAs, setAuthenticatedAs] = useState("");
   const [err, setErr] = useState("");
   const [copied, setCopied] = useState(false);
   const [listen, setListen] = useState<boolean | null>(null);
@@ -32,6 +33,7 @@ export default function PrayerRoom() {
         if (!r.ok) throw new Error(d.error);
         setToken(d.token);
         setRole(d.role);
+        setAuthenticatedAs(d.authenticatedAs);
       })
       .catch((e) => setErr(e.message));
   }, [room, listen]);
@@ -114,6 +116,9 @@ export default function PrayerRoom() {
         </button>
         <span style={{ ...chip, cursor: "default" }}>
           API role: {role || "loading"}
+        </span>
+        <span style={{ ...chip, cursor: "default" }}>
+          Signed in as: {authenticatedAs || "loading"}
         </span>
         {role === "host" && <HostPanel room={room} />}
       </div>
